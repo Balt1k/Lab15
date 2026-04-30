@@ -1,0 +1,10 @@
+body {
+    background: linear-gradient(135deg, aqua, darkblue) fixed;
+    margin: 0;
+}
+h1 {
+    text-align: center;
+}
+p {
+    text-align: center;
+}
